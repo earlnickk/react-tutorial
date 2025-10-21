@@ -1,0 +1,57 @@
+body {
+  background-color: #fdfcf7;
+  font-family: 'Times New Roman', Times, serif;
+  margin: 0;
+  padding: 0;
+}
+
+.newspaper-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.newspaper-article {
+  background-color: #fffdf8;
+  border: 2px solid #000;
+  width: 600px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.headline {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  border-bottom: 1px solid black;
+  padding-bottom: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.profile-image {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid black;
+  margin: 20px 0 10px;
+  filter: grayscale(100%);
+}
+
+.caption {
+  font-size: 0.9rem;
+  color: #444;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.article-text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: justify;
+  color: #111;
+  padding: 0 10px;
+}
